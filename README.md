@@ -1,7 +1,5 @@
-﻿# Spacia Test Runner – releases
+﻿Unstable beta builds for "Spacia Test Runner"
 
-Installer for **Spacia Test Runner** to test the live SPACIA website (app.spacia.africa) automatically.
+DO NOT DOWNLOAD FROM THIS REPO
 
-**Install:** open the latest release under **"Releases"** and download then run it. Windows may say the publisher is unknown: choose **More info → Run anyway**.
-
-The installer contains the test code only: Each tester enters their own test accounts when the app first starts.
+ Go to https://github.com/benjybolton/spacia-test-runner/releases/latest
